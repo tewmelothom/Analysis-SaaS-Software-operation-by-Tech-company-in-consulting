@@ -1,4 +1,4 @@
-#2.1 Agrégation : calculer des moyennes d'usage par client
+# Agrégation : calculer des moyennes d'usage par client
 usage_agg = (
     usage_logs
     .groupby("client_id")
@@ -13,7 +13,7 @@ usage_agg = (
     .reset_index()
 )
 
-# 3.1 Agrégation du support par client
+# Agrégation du support par client
 support_agg = (
     support_tickets
     .groupby("client_id")
@@ -25,7 +25,7 @@ support_agg = (
     .reset_index()
 )
 
-# 4.1 Calculer la fréquence de retards par client
+# Calculer la fréquence de retards par client
 billing_agg = (
     billing
     .groupby("client_id")
